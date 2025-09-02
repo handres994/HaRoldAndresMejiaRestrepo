@@ -1,0 +1,27 @@
+.componenteTres {
+    display: flex;
+    flex-direction: column;
+    border-radius: 10px;
+    height: 40vh;
+    width: 15vw;
+    overflow: hidden;
+    border: 1px solid #ccc;
+}
+
+.tituloComponenteTres {
+    background-color: rgb(241, 248, 241);
+    flex: 1.1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+}
+
+.titulo {
+    background-color: #fff;
+    flex: .9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+}
